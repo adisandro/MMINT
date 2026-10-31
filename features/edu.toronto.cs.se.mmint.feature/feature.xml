@@ -88,7 +88,6 @@ sets of related models.
       <import feature="org.eclipse.emf.sdk"/>
       <import feature="org.eclipse.emf.validation.sdk"/>
       <import feature="org.eclipse.ocl.all.sdk"/>
-      <import feature="org.eclipse.papyrus.sdk.feature"/>
       <import feature="org.eclipse.sirius.specifier"/>
       <import feature="org.eclipse.sirius.specifier.properties.feature"/>
       <import feature="org.eclipse.viatra.query.sdk.feature.source"/>
@@ -144,14 +143,6 @@ sets of related models.
 
    <plugin
          id="edu.toronto.cs.se.mmint.primitive.editor"
-         version="0.0.0"/>
-
-   <plugin
-         id="edu.toronto.cs.se.mmint.papyrus"
-         version="0.0.0"/>
-
-   <plugin
-         id="edu.toronto.cs.se.mmint.papyrus.edit"
          version="0.0.0"/>
 
 </feature>

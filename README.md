@@ -46,7 +46,6 @@ Then, install the following components (`Help > Install New Software`):
   * `Henshin SDK`
   * `M2E - Maven Integration for Eclipse`
   * `OCL Examples and Editors SDK`
-  * `Papyrus for UML`
   * `Sirius Properties Views - Specifier Support`
   * `Sirius Specifier Environment`
   * `VIATRA Query and Transformation SDK`
